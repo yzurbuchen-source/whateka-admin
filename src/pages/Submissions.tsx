@@ -275,6 +275,7 @@ export function Submissions() {
       social_tags: s.social_tags ?? [],
       is_indoor: s.is_indoor ?? false,
       is_outdoor: s.is_outdoor ?? true,
+      is_whateka_certified: (s as any).is_whateka_certified ?? false,
       date_label: (s as any).date_label ?? '',
       date_start: (s as any).date_start ?? '',
       date_end: (s as any).date_end ?? '',
